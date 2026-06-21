@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Home */
+
+#homeSection {
+    height: 90vh;
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.4),
+            rgba(0,0,0,0.4)
+        ),
+        url("https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.welcome {
+    color: white;
+}
+
+.welcome h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    font-size: 24px;
+}
+
+/* Products */
+
+#productsSection {
+    display: none;
+    padding: 40px;
+}
+
+#productsSection h1 {
+    text-align: center;
+}
+
+#search {
+    display: block;
+    margin: 30px auto;
+    width: 300px;
+    padding: 12px;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.product-card {
+    width: 260px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px lightgray;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.title {
+    margin-top: 10px;
+}
+
+.description {
+    margin-top: 10px;
+    color: gray;
+}
+
+.price {
+    margin-top: 10px;
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Product Details */
+
+#productDetails {
+    display: none;
+    padding: 50px;
+}
+
+#backBtn {
+    padding: 12px 20px;
+    border: none;
+    background: orange;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.details-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.details-card img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.details-info {
+    width: 500px;
+}
+
+.details-info h1 {
+    margin-bottom: 20px;
+}
+
+.details-info p {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.details-info h2 {
+    color: green;
+}
+
+/* About */
+
+#aboutSection {
+    display: none;
+    padding: 50px;
+    line-height: 2;
+}
+
+/* Contact */
+
+#contactSection {
+    display: none;
+    padding: 50px;
+}
+
+.contact-card {
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    box-shadow: 0 0 10px lightgray;
+    border-radius: 15px;
+}

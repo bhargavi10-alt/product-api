@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🛍️ ShopEasy</div>
+
+        <nav>
+            <a href="#" id="homeBtn">Home</a>
+            <a href="#" id="productsBtn">Products</a>
+            <a href="#" id="aboutBtn">About</a>
+            <a href="#" id="contactBtn">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="homeSection">
+        <div class="welcome">
+            <h1>Welcome to ShopEasy</h1>
+
+            <p>
+                Discover amazing products and enjoy the
+                best shopping experience at unbeatable prices.
+            </p>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="productsSection">
+
+        <h1>Our Products</h1>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search products..."
+        >
+
+        <div id="products"></div>
+
+    </section>
+
+    <!-- Product Details -->
+    <section id="productDetails">
+
+        <button id="backBtn">
+            ← Back to Home
+        </button>
+
+        <div class="details-card">
+
+            <img id="detailImage">
+
+            <div class="details-info">
+
+                <h1 id="detailTitle"></h1>
+
+                <p id="detailDescription"></p>
+
+                <h2 id="detailPrice"></h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="aboutSection">
+
+        <h1>About ShopEasy</h1>
+
+        <p>
+            ShopEasy is an e-commerce website developed
+            using HTML, CSS and JavaScript.
+        </p>
+
+        <h2>How This Website Works</h2>
+
+        <ul>
+            <li>Home page shows a banner.</li>
+            <li>Products are fetched from API.</li>
+            <li>Search helps users find products.</li>
+            <li>Clicking a product opens its details.</li>
+            <li>JavaScript controls navigation.</li>
+        </ul>
+
+        <h2>How to Edit</h2>
+
+        <ul>
+            <li>index.html → Structure</li>
+            <li>style.css → Design</li>
+            <li>script.js → Functionality</li>
+        </ul>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contactSection">
+
+        <h1>Contact Us</h1>
+
+        <div class="contact-card">
+
+            <h2>Website Developer</h2>
+
+            <p><strong>Name:</strong> Vaka Bhargavi</p>
+            <p><strong>Email:</strong> bhargavi@gmail.com</p>
+            <p><strong>Role:</strong> Frontend Developer</p>
+
+        </div>
+
+    </section>
+
+    <!-- Product Template -->
+    <template id="products_template">
+
+        <div class="product-card">
+
+            <img class="image">
+
+            <h3 class="title"></h3>
+
+            <p class="description"></p>
+
+            <p class="price"></p>
+
+        </div>
+
+    </template>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
